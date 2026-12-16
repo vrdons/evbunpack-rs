@@ -2,6 +2,7 @@
 
 Rust implementation of [Enigma Virtual Box](https://enigmaprotector.com/en/downloads/changelogenigmavb.html) unpacker — a port of the [evbunpack](https://github.com/mos9527/evbunpack) Python project.
 
+> This project moved to gitlab: https://gitlab.com/vrdons/evbunpack-rs
 ## Features
 
 - **Executable unpacking**
